@@ -1,0 +1,213 @@
+!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXORA DIGITAL</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+margin:0;
+
+font-family:Arial,sans-serif;
+
+background:#080d1b;
+
+color:white;
+
+}
+
+header{
+
+padding:25px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+border-bottom:1px solid #25304a;
+
+}
+
+.logo{font-size:23px;font-weight:bold;color:#75a0ff}
+
+nav a{color:white;text-decoration:none;margin-left:20px}
+
+.hero{text-align:center;padding:100px 20px}
+
+h1{font-size:48px}
+
+h1 span{color:#65cbea}
+
+p{color:#b4c3df;line-height:1.7}
+
+.btn{
+
+display:inline-block;
+
+background:#668cff;
+
+color:#080d1b;
+
+padding:14px 25px;
+
+border-radius:10px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+margin-top:15px;
+
+}
+
+section{padding:65px 8%;text-align:center}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+}
+
+.card{
+
+background:#121e35;
+
+padding:30px;
+
+border-radius:15px;
+
+border:1px solid #293b60;
+
+}
+
+.card h3{color:#70cbed}
+
+footer{
+
+text-align:center;
+
+padding:30px;
+
+color:#8493ad;
+
+border-top:1px solid #25304a;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">NEXORA DIGITAL</div>
+
+<nav>
+
+<a href="#servicios">Servicios</a>
+
+<a href="#nosotros">Nosotros</a>
+
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h1>Impulsa tu negocio <span>digital</span></h1>
+
+<p>Diseño, creatividad y tecnología para ayudar a pequeños negocios a crecer online.</p>
+
+<a class="btn" href="#contacto">Trabaja con nosotros</a>
+
+</div>
+
+<section id="servicios">
+
+<h1>Nuestros servicios</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Diseño web</h3>
+
+<p>Webs modernas y profesionales para tu negocio.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Redes sociales</h3>
+
+<p>Diseño de publicaciones y contenido digital.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Edición de vídeos</h3>
+
+<p>Vídeos creativos para tus redes sociales.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Inteligencia artificial</h3>
+
+<p>Soluciones digitales para mejorar tu productividad.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="nosotros">
+
+<h1>Sobre NEXORA</h1>
+
+<p>Somos una agencia digital enfocada en creatividad, innovación y soluciones tecnológicas.</p>
+
+</section>
+
+<section id="contacto">
+
+<h1>¿Empezamos?</h1>
+
+<p>Cuéntanos qué necesitas para tu negocio.</p>
+
+<a class="btn" href="mailto:TU_CORREO@EJEMPLO.COM">Contactar</a>
+
+</section>
+
+<footer>
+
+© 2026 NEXORA DIGITAL · Todos los derechos reservados.
+
+</footer>
+
+</body>
+
+</html>
